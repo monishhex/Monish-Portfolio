@@ -1,7 +1,4 @@
 import { motion } from 'framer-motion';
-
-import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
-import { AnimatedButton } from './AnimatedButton';
 const Grohubz = '/images/grohubz.png';
 const MERN = '/images/mernEngineers.png';
 
