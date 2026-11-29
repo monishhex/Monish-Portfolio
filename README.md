@@ -1,4 +1,4 @@
-# Dinesh Pawar Portfolio - React JS
+# Monish Portfolio - React JS
 
 Converted from the original Next.js App Router project to a Vite + React + TypeScript application.
 
